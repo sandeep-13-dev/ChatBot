@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Alice Smith",
+        "department": "Engineering",
+        "email": "alice.smith@enterprise.com",
+        "leave_balance": 15
+    },
+    {
+        "name": "Bob Jones",
+        "department": "Human Resources",
+        "email": "bob.jones@enterprise.com",
+        "leave_balance": 22
+    },
+    {
+        "name": "Charlie Brown",
+        "department": "Finance",
+        "email": "charlie.brown@enterprise.com",
+        "leave_balance": 8
+    },
+    {
+        "name": "Diana Prince",
+        "department": "IT Support",
+        "email": "diana.prince@enterprise.com",
+        "leave_balance": 14
+    }
+]
